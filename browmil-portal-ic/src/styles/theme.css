@@ -1,0 +1,29 @@
+:root{
+  --bg: #0b0f14;
+  --surface: #101826;
+  --stroke: rgba(255,255,255,0.08);
+  --text: rgba(255,255,255,0.92);
+  --muted: rgba(255,255,255,0.68);
+
+  --brand: #17b26a;
+  --brand2: #f2c14e;
+
+  --ok: rgba(23,178,106,0.18);
+  --warn: rgba(242,193,78,0.18);
+
+  --radius: 16px;
+  --shadow: 0 12px 40px rgba(0,0,0,0.35);
+
+  --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+}
+
+*{ box-sizing:border-box; }
+html,body{ height:100%; }
+body{
+  margin:0;
+  font-family: var(--font);
+  color: var(--text);
+  background: radial-gradient(1200px 600px at 15% -10%, rgba(23,178,106,0.25), transparent 55%),
+              radial-gradient(900px 500px at 95% 0%, rgba(242,193,78,0.18), transparent 55%),
+              var(--bg);
+}
